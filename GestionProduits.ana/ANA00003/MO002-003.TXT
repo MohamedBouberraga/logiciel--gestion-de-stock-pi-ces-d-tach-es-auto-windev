@@ -1,0 +1,3 @@
+//MO002-003.TXT ANA00002 TO ANA00003
+Produit		TAR	496	nouvelle taille enregistrement : 496
+Produit	DateAjout	CNW	Date (aaaammjj)$Date et Heure (aaaammjjhhmmssccc)	la rubrique DateAjout a pour nouveau type Date (aaaammjj)

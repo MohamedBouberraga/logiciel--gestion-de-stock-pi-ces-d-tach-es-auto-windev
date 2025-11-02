@@ -1,0 +1,4 @@
+//MO003-004.TXT ANA00003 TO ANA00004
+Produit		TAR	497	nouvelle taille enregistrement : 497
+Produit	Stock	CNW	Monétaire$Entier non signé sur 8 octets	la rubrique Stock a pour nouveau type Monétaire
+Produit	DateAjout	CNW	Date et Heure (aaaammjjhhmmssccc)$Date (aaaammjj)	la rubrique DateAjout a pour nouveau type Date et Heure (aaaammjjhhmmssc

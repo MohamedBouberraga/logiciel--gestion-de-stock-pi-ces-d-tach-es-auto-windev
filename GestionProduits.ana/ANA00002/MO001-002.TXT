@@ -1,0 +1,3 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+Produit		TAR	495	nouvelle taille enregistrement : 495
+Produit	Prix	CNW	Entier sur 4 octets$Monétaire	la rubrique Prix a pour nouveau type Entier sur 4 octets
